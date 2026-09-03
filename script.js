@@ -107,7 +107,7 @@ const I18N = {
   en: {
     nav_home: 'Home', nav_cases: 'Cases', nav_ranks: 'Ranks', nav_badges: 'Badges', nav_about: 'About', settings: 'Settings',
     nav_team: 'Team',
-    team_eyebrow: 'The Crew', team_title: 'Our Team',
+    team_eyebrow: 'Our Team', team_title: 'The OTP',
     team_sub: 'Fifteen students from President University built, tested and ran this project - grouped here by the division each of them worked in.',
     team_lead: 'Project Lead', team_no_ig: 'no Instagram',
     hero_t1: 'Spot the Trap.', hero_t2: 'Escape the Scam.',
@@ -168,7 +168,7 @@ const I18N = {
   id: {
     nav_home: 'Beranda', nav_cases: 'Kasus', nav_ranks: 'Peringkat', nav_badges: 'Lencana', nav_about: 'Tentang', settings: 'Pengaturan',
     nav_team: 'Tim',
-    team_eyebrow: 'Kru Kami', team_title: 'Tim Kami',
+    team_eyebrow: 'Tim Kami', team_title: 'The OTP',
     team_sub: 'Lima belas mahasiswa President University membangun, menguji, dan menjalankan proyek ini - dikelompokkan sesuai divisi masing-masing.',
     team_lead: 'Ketua Pelaksana', team_no_ig: 'tanpa Instagram',
     hero_t1: 'Kenali Jebakannya.', hero_t2: 'Lolos dari Penipuan.',
@@ -856,7 +856,7 @@ function renderBadges() {
 /* ---------- team ---------- */
 const TEAM = [
   { id: 'leads', name: { en: 'Project Leads', id: 'Pimpinan Proyek' }, members: [
-    { name: 'Fajar Ilham Surya Wisesa', g: 'm', av: { hair: 'crew' }, role: { en: 'Project Manager', id: 'Manajer Proyek' }, ig: 'wise_esaa', lead: true },
+    { name: 'Fajar Ilham Surya Wisesa', g: 'm', av: { hair: 'crew' }, role: { en: 'Project Manager', id: 'Manajer Proyek' }, ig: 'wise_esaa' },
     { name: 'Azizah Putri Susanto', g: 'f', av: { hair: 'hijab' }, role: { en: 'Vice Project Manager', id: 'Wakil Manajer Proyek' }, ig: 'azizahsusant' },
     { name: 'Keefi Almer Firdaus', g: 'm', av: { hair: 'crop' }, role: { en: 'Secretary', id: 'Sekretaris' }, ig: 'kklmfir' },
     { name: 'Risma Kartika', g: 'f', av: { hair: 'long' }, role: { en: 'Treasurer', id: 'Bendahara' }, ig: 'rismakartika04' }
